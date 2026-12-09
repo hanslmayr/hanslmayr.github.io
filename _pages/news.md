@@ -5,6 +5,14 @@ permalink: /news/
 author_profile: true
 ---
 ---
+<img align="left" src="https://hanslmayr.github.io/images/paper.jpg" width="150 px" style="padding: 20px">
+
+09/12/26 New paper alert! The first Dr. Eleonora Marcantoni's first-author [paper](https://doi.org/10.64898/2026.07.20.739535) "Assessing the longevity of the Theta-induced Memory Effect (TIME)" Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. got accepted at *Imaging Neuroscience*!
+<br>
+<br>
+<br>
+<br>
+
 <img align="left" src="https://hanslmayr.github.io/images/SFN26_Simons_pics_47.jpeg" width="300 px" style="padding: 20px">
 <br>
 01/12/26  Exciting news alert! Prof. Simon Hanslmayr, Dr. Eleonora Marcantoni, Ying Yao, and Yuxin Li attended this year's **Society for Neuroscience (SfN) conference** in Washington, D.C.<br>
