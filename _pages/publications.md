@@ -20,8 +20,6 @@ Hainke, L., Neumaier, V., Marcantoni, E., Wang,  D., Capstick, K. Spitschan, M.
 
 Marcantoni, E., Daube, C., Wang, D., Cao, C., Su, B., Zhan, S., Ince, R.A.A., Parkkonen, L., Palva, S., Bush, D., Hanslmayr, S. Non-invasive tracking of hippocampal theta oscillations. *biorxiv*, [preprint](https://www.biorxiv.org/content/10.64898/2026.01.13.699218v1)  
 
-Duecker, K., Shapiro, K.L., Hanslmayr, S., Griffiths, B.J., Quinn, A.J., Wolfe, J., Pan, Y., Pastuszak, A., Jensen, O. Higher baseline alpha power is associated with faster responses in visual search. *biorxiv*, [preprint](https://doi.org/10.1101/2025.08.29.673162)
-
 Kahn, M., Chan, D., Wang, D., Geigenmuller, U., Blanco-Duque, C., Murdock, M.H., Suk, H.J.,  Jackson, B., Jakkamsetti, V., Niederst, E.,  Brown, E.N., Boyden, E.S., McHugh, T., Adaikkan, C., Singer, A.C., Hanslmayr, S., Tsai, L.H. Gamma sensory stimulation and effects on the brain. *bioRxiv*, [preprint](https://www.biorxiv.org/content/10.1101/2023.10.30.564197v1) 
 
 Chen, Q., McAllister, C.J., Elliott, M.T., Shapiro, K.L., Hanslmayr, S. Beta bursts correlate with synchronization of movements to rhythmic sounds. *bioRxiv*, [preprint](https://www.biorxiv.org/content/10.1101/2023.03.14.532353v1)
@@ -31,7 +29,9 @@ Chen, Q., McAllister, C.J., Elliott, M.T., Shapiro, K.L., Hanslmayr, S. Beta bur
 2026
 ---
 ---
-Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. Assessing the longevity of the Theta-induced Memory Effect (TIME). *Imaging Neuroscience*, [paper](https://doi.org/10.64898/2026.07.20.739535)
+Duecker, K., Shapiro, K.L., Hanslmayr, S., Griffiths, B.J., Quinn, A.J., Wolfe, J., Pan, Y., Pastuszak, A., Jensen, O. Higher baseline alpha power is associated with faster responses in visual search. *biorxiv*, [paper](https://www.biorxiv.org/content/10.1101/2025.08.29.673162v1)
+
+Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. Assessing the persistence of the Theta-induced Memory Effect (TIME) after an overnight delay. *Imaging Neuroscience*, [paper](https://doi.org/10.64898/2026.07.20.739535)
 
 Marsh, D.C, Sokoliuk, R., Aquino, K.M., Wilson, R., Pakenham, D.O., Sanchez Panchuelo, R., Brookes, M.J., **Hanslmayr**, S., Mayhew, S.D, Francis, S.T., Mullinger, K.J. Cortical-layer EEG-fMRI at 7T: experimental setup and analysis pipeline to elucidate generating mechanisms of alpha oscillations. *Imaging Neuroscience*, [paper](https://doi.org/10.1101/2025.09.09.674189)
 
