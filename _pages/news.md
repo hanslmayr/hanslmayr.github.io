@@ -7,7 +7,7 @@ author_profile: true
 ---
 <img align="left" src="https://hanslmayr.github.io/images/paper.jpg" width="150 px" style="padding: 20px">
 
-10/12/26 New paper alert! "Higher baseline alpha power is associated with faster responses in visual search." Duecker, K., Shapiro, K.L., **Hanslmayr, S.,** Griffiths, B.J., Quinn, A.J., Wolfe, J., Pan, Y., Pastuszak, A., Jensen, O. got accepted at *iScience*, [paper](https://www.biorxiv.org/content/10.1101/2025.08.29.673162v1)
+10/12/26 New paper alert! "Higher baseline alpha power is associated with faster responses in visual search." Duecker, K., Shapiro, K.L., Hanslmayr, S., Griffiths, B.J., Quinn, A.J., Wolfe, J., Pan, Y., Pastuszak, A., Jensen, O. got accepted at *iScience*, [paper](https://www.biorxiv.org/content/10.1101/2025.08.29.673162v1)
 <br>
 <br>
 <br>
@@ -15,7 +15,7 @@ author_profile: true
 
 <img align="left" src="https://hanslmayr.github.io/images/paper.jpg" width="150 px" style="padding: 20px">
 
-09/12/26 New paper alert! The first Dr. Eleonora Marcantoni's first-author [paper](https://doi.org/10.64898/2026.07.20.739535) "Assessing the persistence of the Theta-induced Memory Effect (TIME) after an overnight delay." Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. got accepted at *Imaging Neuroscience*!
+09/12/26 New paper alert! The first Dr. Eleonora Marcantoni's first-author [paper](https://doi.org/10.1162/IMAG.a.1528) "Assessing the persistence of the Theta-induced Memory Effect (TIME) after an overnight delay." Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. got accepted at *Imaging Neuroscience*!
 <br>
 <br>
 <br>
