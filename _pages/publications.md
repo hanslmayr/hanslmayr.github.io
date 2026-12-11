@@ -29,9 +29,9 @@ Chen, Q., McAllister, C.J., Elliott, M.T., Shapiro, K.L., Hanslmayr, S. Beta bur
 2026
 ---
 ---
-Duecker, K., Shapiro, K.L., Hanslmayr, S., Griffiths, B.J., Quinn, A.J., Wolfe, J., Pan, Y., Pastuszak, A., Jensen, O. Higher baseline alpha power is associated with faster responses in visual search. *biorxiv*, [paper](https://www.biorxiv.org/content/10.1101/2025.08.29.673162v1)
+Duecker, K., Shapiro, K.L., Hanslmayr, S., Griffiths, B.J., Quinn, A.J., Wolfe, J., Pan, Y., Pastuszak, A., Jensen, O. Higher baseline alpha power is associated with faster responses in visual search. *iScience*, [paper](https://www.biorxiv.org/content/10.1101/2025.08.29.673162v1)
 
-Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. Assessing the persistence of the Theta-induced Memory Effect (TIME) after an overnight delay. *Imaging Neuroscience*, [paper](https://doi.org/10.64898/2026.07.20.739535)
+Marantoni, E., Wang, D., Shapiro, K.L., Hanslmayr, S. Assessing the persistence of the Theta-induced Memory Effect (TIME) after an overnight delay. *Imaging Neuroscience*, [paper](https://doi.org/10.1162/IMAG.a.1528)
 
 Marsh, D.C, Sokoliuk, R., Aquino, K.M., Wilson, R., Pakenham, D.O., Sanchez Panchuelo, R., Brookes, M.J., **Hanslmayr**, S., Mayhew, S.D, Francis, S.T., Mullinger, K.J. Cortical-layer EEG-fMRI at 7T: experimental setup and analysis pipeline to elucidate generating mechanisms of alpha oscillations. *Imaging Neuroscience*, [paper](https://doi.org/10.1101/2025.09.09.674189)
 
